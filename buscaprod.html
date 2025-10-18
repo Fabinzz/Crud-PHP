@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <title>Gerenciamento de produtos</title>
+</head>
+<body>
+    <section>
+        <div class="container search-container">
+            <a href="index.html" class="back-btn">← Voltar</a>
+            <h2>Administrar produtos</h2>
+            
+            <div id="resposta">
+                <p class="resposta-text">Buscar e atualizar Produto</p>
+            </div>
+
+            <div id="buscarId" class="card">
+                <h3>Buscar produto</h3>
+                <div class="form-group">
+                    <label for="getProdutoId">ID do produto</label>
+                    <input type="number" placeholder="Digite o ID do produto..." id="getProdutoId" min="0" required>
+                </div>
+                <button class="btn-primary" id="buscarID" onclick="getProduto()">Buscar produto</button>
+            </div>
+
+            <div id="att" class="card">
+                <h3>Gerenciar produto</h3>
+                <div class="form-group">
+                    <label for="nomeProd">Nome</label>
+                    <input type="text" placeholder="Nome do produto..." id="nomeProd" minlength="2" maxlength="35" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="precoProd">Preço</label>
+                        <input type="number" placeholder="Preço" id="precoProd" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantProd">Quantidade</label>
+                        <input type="number" placeholder="Quantidade" id="quantProd" min="1" required>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn-update" id="attP" onclick="updateProduto()">Atualizar</button>
+                    <button class="btn-delete" id="excP" onclick="deleteProduto()">Excluir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/getProd.js"></script>
+    <script src="js/updateProd.js"></script>
+    <script src="js/deleteProd.js"></script>
+</body>
+</html>

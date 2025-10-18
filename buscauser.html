@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <title>Gerenciamento de usuários</title>
+</head>
+<body>
+    <section>
+        <div class="container search-container">
+            <a href="index.html" class="back-btn">← Voltar</a>
+            <h2>Administrar usuários</h2>
+
+            <div id="resposta">
+                <p class="resposta-text">Buscar e atualizar Usuário</p>
+            </div>
+
+            <div id="buscarId" class="card">
+                <h3>Buscar usuário</h3>
+                <div class="form-group">
+                    <label for="getUserId">ID do usuário</label>
+                    <input type="number" placeholder="Digite o ID do usuário..." id="getUserId" min="0" required>
+                </div>
+                <button class="btn-primary" id="buscarID" onclick="getUser()">Buscar usuário</button>
+            </div>
+
+            <div id="att" class="card">
+                <h3>Gerenciar usuário</h3>
+                
+                <div class="form-group">
+                    <label for="inpuNome">Nome</label>
+                    <input type="text" placeholder="Nome completo" id="inpuNome" minlength="3" maxlength="35" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="inpuEmail">E-mail</label>
+                    <input type="email" placeholder="email@exemplo.com" id="inpuEmail" minlength="3" maxlength="35" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="inpuSenha">Senha</label>
+                    <input type="password" placeholder="Senha do usuário" id="inpuSenha" minlength="4" maxlength="35" required>
+                </div>
+
+                <div id="ender" class="address-section">
+                    <h4>Endereço</h4>
+                    
+                    <div class="form-group">
+                        <label>CEP</label>
+                        <input name="cep" type="text" id="cep" maxlength="9" onblur="pesquisacep(this.value)" placeholder="00000-000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Rua</label>
+                        <input name="rua" type="text" id="rua" placeholder="Nome da rua" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Bairro</label>
+                        <input name="bairro" type="text" id="bairro" placeholder="Nome do bairro" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Cidade</label>
+                            <input name="cidade" type="text" id="cidade" placeholder="Cidade" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Estado</label>
+                            <input name="uf" type="text" id="uf" placeholder="UF" maxlength="2" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn-update" id="attID" onclick="updateUser()">Atualizar</button>
+                    <button class="btn-delete" id="excID" onclick="deleteUser()">Excluir</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="map"></div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="js/cep.js"></script>
+    <script src="js/getUser.js"></script>
+    <script src="js/updateUser.js"></script>
+    <script src="js/deleteUser.js"></script>
+</body>
+</html>

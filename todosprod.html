@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de produtos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <a href="index.html" class="back-btn">← Voltar</a>
+            
+            <div id="resposta">
+                <p class="resposta-text">Gerenciar Produtos</p>
+            </div>
+
+            <div id="divPerso" class="card">
+                <h2>Lista de produtos</h2>
+                <button class="btn-primary" id="getAllButton" onclick="getAllProd()">Listar produtos</button>
+                <div id="produtosList"></div>
+            </div>
+        </div>
+    </section>
+    <script src="js/getAllProd.js"></script>
+</body>
+</html>

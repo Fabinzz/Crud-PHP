@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de usuários</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <a href="index.html" class="back-btn">← Voltar</a>
+            
+            <div id="resposta">
+                <p class="resposta-text">Gerenciar Usuários</p>
+            </div>
+
+            <div id="divPerso" class="card">
+                <h2>Lista de usuários</h2>
+                <button class="btn-primary" id="getAllButton" onclick="getAllUser()">Listar usuários</button>
+                <div id="usersList"></div>
+            </div>
+        </div>
+    </section>
+    <script src="js/getAllUser.js"></script>
+</body>
+
+</html>
